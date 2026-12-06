@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated DuckDB database
+analytics.duckdb
+analytics.duckdb.wal
+
+# Generated sample datasets
+data/events_parquet/
+data/users.csv
+data/categories.jsonl
